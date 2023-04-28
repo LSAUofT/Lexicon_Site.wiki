@@ -44,7 +44,7 @@
 - for more help with this: [https://airtable.com/developers/web/guides/personal-access-tokens](https://airtable.com/developers/web/guides/personal-access-tokens)
 
 ### PyAirtable:
-    - When you do a search with it using `table.all()`, you will get back results from that table in the form of a list containing a dict containing another dict that has all the data for one row of the table
-        - outer list is list of search results
-        - outer dict contains ‘id’, ‘createdTime’, and ‘fields’ of a record (one row of the table)
-        - inner dict associated with the key ‘fields’ is going to have key that is column header, and value that is the value for that particular row
+- When you do a search with it using `table.all()`, you will get back results from that table in the form of a list containing a dict containing another dict that has all the data for one row of the table
+    - outer list is list of search results
+    - outer dict contains ‘id’, ‘createdTime’, and ‘fields’ of a record (one row of the table)
+    - inner dict associated with the key ‘fields’ is going to have key that is column header, and value that is the value for that particular row
