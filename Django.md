@@ -89,9 +89,9 @@ For a brief overview of the MVT architectural pattern that Django uses: [https:/
     - link to docs: [https://docs.djangoproject.com/en/4.1/ref/templates/language/](https://docs.djangoproject.com/en/4.1/ref/templates/language/)
 
 > Using the template system in Python is a three-step process:|
-First: You configure an `[Engine](https://docs.djangoproject.com/en/4.1/ref/templates/api/#django.template.Engine)`.
-Second: You compile template code into a `[Template](https://docs.djangoproject.com/en/4.1/ref/templates/api/#django.template.Template)`.
-Third: You render the template with a `[Context](https://docs.djangoproject.com/en/4.1/ref/templates/api/#django.template.Context)`.
+First: You configure an `Engine`.
+Second: You compile template code into a `Template`.
+Third: You render the template with a `Context`.
 > 
 
 information can be sent from backend to front end in the form of a “context” (dict with variable name for the django template language mapped to some python value / variable!
@@ -129,7 +129,7 @@ E**xample of most correct file structure — think of apps as classes; they perf
 
 ## Possible Future Avenues of Investigation
 
-- URL dispatcher (what the hell is it, what does it do)
+- URL dispatcher (what is it, what does it do)
     - URLconfs map URL patterns to views
 - django tutorial part 3 has notes on raising exceptions and working with views — kind of important!
 - the way that django does inheritance for templates (how django does “Views”)
