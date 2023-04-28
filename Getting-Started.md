@@ -37,3 +37,7 @@ Commands to run:
     - Close the IDE’s terminal and re-open it
 4. If your terminal path includes “env” / “venv” somewhere in it, you’re in a virtual environment! Congrats :) It works :)
 5. Run `pip install -r requirements.txt` (If you’re using VSCode, we just had to manually add packages to requirements.txt. Sorry.)
+
+## Git
+
+If you're here, you've obviously figured out something about GitHub. If you’ve taken CSC207, you should already have git set up and working. If not, follow along with a YouTube video on how to set up git.
