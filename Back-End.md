@@ -11,6 +11,8 @@ In the LexiconSite folder:
     - `urls.py` specifies something like a “table of contents” for the site. Declare URLs here! And also see the “URL Dispatchers” page of Django documentation for details on request handling.
     - `asgi.py` and `wsgi.py` are the entry point for web servers to serve the project. Further details are beyond me.
 - `base` and `seach` are both “apps”: directories housing all the stuff needed for their respective web applications. (Take a look at [[Django tutorial part 1](https://docs.djangoproject.com/en/4.2/intro/tutorial01/)](https://docs.djangoproject.com/en/4.2/intro/tutorial01/) for what projects vs apps are.)
+    - `base` provides all the functionality needed for just displaying unchanging pages (e.g. the About pages, the Home page).
+    - `search` is for the website’s search functions, both basic and advanced. Currently, advanced search doesn’t do anything.
     - Since there are on the same level as `manage.py`, these can be imported as their own top-level modules.
     - In general, views are located in `<app-name>/views.py` .
 - `static` is where we store images, JavaScript files, and CSS files that will be used by multiple apps. Each type of file is in their own appropriately-named directory.
