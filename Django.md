@@ -14,3 +14,15 @@ Check out the documentation here: [https://docs.djangoproject.com/en/4.1/](https
 - You can refer to the base project directory using the BASE_DIR variable in the `settings.py` file
 - From docs: “Django apps are “pluggable”: You can use an app in multiple projects, and you can distribute apps, because they don’t have to be tied to a given Django installation.”
 - To ensure that django knows an app you’ve written is to be ‘included’, make sure to add `<app-name>.apps.<AppName>Config` — note the capitalized letters — to settings file
+
+## Commands
+
+(all of these should be preceded by `python manage.py`
+
+- runserver — runs the server; basically sets up the server and lets you see what the website looks like
+- startapp — creates base directory for making an app
+- collectstatic — something to do with letting Django use local assests?? [may wish to look into this
+- shell — invokes the python shell, but realistically you can also just do this from inside pycharm
+- makemigrations — lets you store any changes you make to your models as a migration (human-editable file on disk)
+- migrate — applies changes to your database
+- check — examines your project for problems without touching the database or making any migrations
