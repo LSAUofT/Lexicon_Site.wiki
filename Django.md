@@ -80,3 +80,62 @@ Check out the documentation here: [https://docs.djangoproject.com/en/4.1/](https
     - in order to have things like ‘class’, ‘id’, and ‘placeholder’ attributes associated with a given input field, you need to assign the field a widget, then assign the widget those attributes
         - make sure to check what a given form field’s default widget is — you want to use and edit that type of widget and not accidentally assign the wrong type
     - this page has the most information about it: [https://docs.djangoproject.com/en/4.1/ref/forms/widgets/](https://docs.djangoproject.com/en/4.1/ref/forms/widgets/)
+
+## Supplemental
+
+For a brief overview of the MVT architectural pattern that Django uses: [https://python.plainenglish.io/the-mvt-design-pattern-of-django-8fd47c61f582](https://python.plainenglish.io/the-mvt-design-pattern-of-django-8fd47c61f582)
+
+- **Note!** You will probably see a lot of talk of templates, which are what Django uses for its frontend. It allows you to have “dynamic HTML” (regular HTML with bits that change based on database information) and I think you have to use Django’s native template language to mark it up. Sorry, I think you have to learn that now.
+    - link to docs: [https://docs.djangoproject.com/en/4.1/ref/templates/language/](https://docs.djangoproject.com/en/4.1/ref/templates/language/)
+
+> Using the template system in Python is a three-step process:|
+First: You configure an `[Engine](https://docs.djangoproject.com/en/4.1/ref/templates/api/#django.template.Engine)`.
+Second: You compile template code into a `[Template](https://docs.djangoproject.com/en/4.1/ref/templates/api/#django.template.Template)`.
+Third: You render the template with a `[Context](https://docs.djangoproject.com/en/4.1/ref/templates/api/#django.template.Context)`.
+> 
+
+information can be sent from backend to front end in the form of a “context” (dict with variable name for the django template language mapped to some python value / variable!
+
+E**xample of most correct file structure — think of apps as classes; they perform one particular function**
+
+- projectname (folder)
+    - app1 (folder)
+        - templates (folder)
+            - app1 (folder)
+                - .html files will go in here
+        - static (folder)
+            - app1 (folder) ← yes i KNOW, but django will have an easier time finding files if you do it like this — the documentation specifically recommends it
+                - images (folder) ← note that for files in this folder, you will have to do `‘images/<file name>’` when referring to them
+                - .js, .css files go in here
+    - app2 (folder)
+        - templates (folder)
+            - app2 (folder)
+        - static (folder)
+            - app2 (folder)
+    - projectname (folder)
+        - init, `settings.py` , etc. go in here
+    - static (folder)
+        - this is for .js and .css files that will be used in multiple apps
+        - if you want this folder included, you will need something like the following:
+        
+        ```jsx
+        STATICFILES_DIRS = [
+        	BASE_DIR / "static",
+        	'/var/www/static/',
+        ]
+        ```
+        
+    - `manage.py` (file)
+
+## Possible Future Avenues of Investigation
+
+- URL dispatcher (what the hell is it, what does it do)
+    - URLconfs map URL patterns to views
+- django tutorial part 3 has notes on raising exceptions and working with views — kind of important!
+- the way that django does inheritance for templates (how django does “Views”)
+- ~~managing static files!!~~
+    - note that you *cannot* just use straight HTML (e.g. having a loop that generates the page line by line — you will not be able to have any javascript or css or images)
+    - you need to be VERY careful with file structure and may have to specify static file directories in order to get django to recognize what static files to ‘serve’
+- setting up database: see django tutorial pt 2 for starting points
+- django admin (see django tutorial pt 2)
+- About the broken pipe error that pops up whenever you run the server: it seems to a Django problem we can’t do anything about? ([https://bugzilla.mozilla.org/show_bug.cgi?id=1354544](https://bugzilla.mozilla.org/show_bug.cgi?id=1354544))
