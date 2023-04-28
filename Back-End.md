@@ -21,5 +21,6 @@ In the LexiconSite folder:
 
 - `static` is where we store images, JavaScript files, and CSS files that will be used by multiple apps. Each type of file is in their own appropriately-named directory.
     - For more on how to handle static files: [https://docs.djangoproject.com/en/4.0/howto/static-files/](https://docs.djangoproject.com/en/4.0/howto/static-files/)
+    - Note: the way we are currently handling static files is... bad. Something worth looking into and cleaning up in future.
 
 - `requirements.txt` lists the dependencies for this project.
