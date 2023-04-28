@@ -1,1 +1,1 @@
-Welcome to the Lexicon_Site wiki!
+Welcome to the Lexicon Site wiki!
