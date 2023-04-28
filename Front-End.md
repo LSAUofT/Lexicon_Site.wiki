@@ -6,11 +6,11 @@ The current HTML files were made using Nicepage; this is why the JavaScript and 
 - Each place that a .css, .js, or an image file name is mentioned, replace the file name with `" '<name of file>' %}"` — the single quotes are important!
     - It may be helpful to do a ctrl + f for the word ‘src’ and ‘href’ to find the places that need editing, if continuing to use Nicepage’s generated HTML files
     - An example from Home.html: `<link rel="stylesheet" href="{% static 'Home.css' %}" media="screen">`
-    - Links to external webpages do ***not*** need to be edited in this way.
+    - Links to external webpages do *not* need to be edited in this way.
 
 ## File Structure
 
-Inside each app directory (see the Django page here on the wiki for a better description of the file structure you can expect), there should be a directory called `static`, inside of which is a directory with the same name as the app. Inside ****that**** is an `images` directory. CSS and JS files specific to this app go in the directory named after the app, and images specific to this app go in the `images` directory.
+Inside each app directory (see the Django page here on the wiki for a better description of the file structure you can expect), there should be a directory called `static`, inside of which is a directory with the same name as the app. Inside *that* is an `images` directory. CSS and JS files specific to this app go in the directory named after the app, and images specific to this app go in the `images` directory.
 
 If you have a static file (images, CSS, JavaScript files) that’s going to be used in multiple apps, put it in the appropriate folder in the `static` directory that is on the same level as the `manage.py` file.
 
