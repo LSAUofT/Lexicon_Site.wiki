@@ -28,5 +28,5 @@ For a particular example, see [https://www.geeksforgeeks.org/django-creating-a-m
 
 ## Additional Notes
 
-- The good news about our current method of handling static photos: this will run and display the page correctly. Bad news: “This method is **grossly inefficient** and probably ****************insecure****************, so **it is unsuitable for production.”** (Django documentation)
+- The good news about our current method of handling static photos: this will run and display the page correctly. Bad news: “This method is **grossly inefficient** and probably **insecure**, so **it is unsuitable for production.”** (Django documentation)
 - If you want to see how an HTML file is supposed to look, assuming there is no Django template language used anywhere in the file, you can select the file in PyCharm, right-click, and choose Open In > Browser > [browser of your choosing]
