@@ -1,6 +1,6 @@
 ## Python
 
-You probably had to set some kind of Python IDE up for class. You will need to actually have Python installed (check this by opening up a terminal and typing `python --version` — this should work across Windows, Linux, and Mac). If you don’t get the version number back, you will have to go to [[python.org](http://python.org/)](http://python.org) and install Python 3.9.
+You probably had to set some kind of Python IDE up for class. You will need to actually have Python installed (check this by opening up a terminal and typing `python --version` — this should work across Windows, Linux, and Mac). If you don’t get the version number back, you will have to go to [python.org](http://python.org/) and install Python 3.9.
 
 ## Django
 
